@@ -1,163 +1,150 @@
- 👋 Hi, I'm Nikita Pandey!
+# 👋 Hi, I'm Nikita Pandey!
 
-💻 .NET Backend Developer | 4+ Years | C#, ASP.NET Core, REST APIs, AWS, Docker, Kubernetes
+🛠️ **Junior SRE | .NET Application Support (L1/L2) | Cloud & DevOps | 4+ Years**
 
-Building secure, scalable enterprise web applications and RESTful APIs across banking, pharmaceutical, and automotive domains.
+Keeping business-critical applications reliable through monitoring, incident management and root-cause analysis, across banking, pharmaceutical and automotive domains.
 
+---
 
+## 🚀 About Me
 
- 🚀 About Me
+I'm an engineer with 4+ years of experience in L1/L2 production application support, monitoring and .NET development, for clients like **Punjab National Bank**, **Takeda Pharmaceutical** and **Maruti Suzuki India Limited**. I can debug an issue end to end, from application code and SQL to the infrastructure it runs on.
 
-I'm a .NET Backend Developer with 4+ years of experience delivering production-grade enterprise applications for clients like **Takeda Pharmaceutical**, **Maruti Suzuki India Limited**, and **Punjab National Bank**.
-
-- 💻 Expert in **C#, ASP.NET Core, Web API, Entity Framework Core, .NET 6+**
-- 🗄️ Strong in **SQL Server, PostgreSQL, MongoDB, stored procedures, indexing, and query optimisation**
-- 🔐 Hands-on with **JWT, MFA, OAuth 2.0, CORS, SOAP, GraphQL** for API security
-- ☁️ Practical experience with **AWS (EC2, EKS, ECS, VPC, S3, Lambda, Route 53, CloudWatch)**
-- 🏗️ Infrastructure as Code with **Pulumi and Docker**
-- 🐳 Working knowledge of **Docker, Kubernetes, GitHub Actions CI/CD**
-- 📊 Monitoring with **Prometheus, Grafana, Kibana, APM, PagerDuty**
-- 🏛️ Follower of **Clean/Onion Architecture, SOLID Principles, Design Patterns, Microservices**
-- 🤝 Open to **.NET Backend, Full-Stack, and Cloud Developer opportunities**
+- 🚨 **Incident management:** ITIL-based incident handling, escalation, troubleshooting and RCA
+- 📊 **Monitoring and logging:** Prometheus, Grafana, ELK Stack (Elasticsearch, Logstash, Kibana), PagerDuty
+- ☁️ **Cloud:** AWS (EC2, EKS, ECS, VPC, S3, ALB, Route 53, CloudWatch)
+- 🐳 **Containers and CI/CD:** Docker, Kubernetes, GitHub Actions
+- 🐧 **Scripting:** Linux and Bash for automation and troubleshooting
+- 💻 **Application side:** C#, ASP.NET Core, .NET 6+, SQL Server, PostgreSQL
+- 🔐 **Security:** SSL certificate management, privileged access (ARCON), JWT, OAuth 2.0
+- 🤝 Open to **Junior SRE, Application Support, Cloud/DevOps and .NET roles** in Pune and Mumbai
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Backend Development
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET_6+-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Web API](https://img.shields.io/badge/Web_API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ADO.NET](https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![LINQ](https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Pulumi](https://img.shields.io/badge/Pulumi-8A3391?style=for-the-badge&logo=pulumi&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Windows Forms](https://img.shields.io/badge/Windows_Forms-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Razor Views](https://img.shields.io/badge/Razor_Views-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-FF6C37?style=for-the-badge)
-![CORS](https://img.shields.io/badge/CORS-005571?style=for-the-badge)
-![WCF](https://img.shields.io/badge/WCF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-
-### Architecture & Patterns
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-512BD4?style=for-the-badge)
-![SOLID](https://img.shields.io/badge/SOLID_Principles-005571?style=for-the-badge)
-![Microservices](https://img.shields.io/badge/Microservices-FF6C37?style=for-the-badge)
-![Design Patterns](https://img.shields.io/badge/Design_Patterns-4169E1?style=for-the-badge)
-![Repository Pattern](https://img.shields.io/badge/Repository_Pattern-512BD4?style=for-the-badge)
-
-### Database
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### APIs & Security
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
-![SOAP](https://img.shields.io/badge/SOAP-005571?style=for-the-badge)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![WCF](https://img.shields.io/badge/WCF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT_Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Identity](https://img.shields.io/badge/Identity_Auth-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![MFA](https://img.shields.io/badge/MFA-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
-![OAuth2](https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
-![Okta](https://img.shields.io/badge/Okta-007DC1?style=for-the-badge&logo=okta&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![1Password](https://img.shields.io/badge/1Password-0094F5?style=for-the-badge&logo=1password&logoColor=white)
+### Reliability, Monitoring & Observability
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Logstash](https://img.shields.io/badge/Logstash-005571?style=for-the-badge&logo=logstash&logoColor=white)
+![Kibana](https://img.shields.io/badge/Kibana-005571?style=for-the-badge&logo=kibana&logoColor=white)
 ![PagerDuty](https://img.shields.io/badge/PagerDuty-06AC38?style=for-the-badge&logo=pagerduty&logoColor=white)
-
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Datadog](https://img.shields.io/badge/Datadog_(Learning)-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
 
 ### Cloud & Infrastructure
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
 ![EKS](https://img.shields.io/badge/EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white)
 ![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
-![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
 ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Route53](https://img.shields.io/badge/Route_53-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![VPC](https://img.shields.io/badge/VPC-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure_(Basic)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
-### DevOps & Containers
+### DevOps, Containers & Automation
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Pulumi](https://img.shields.io/badge/Pulumi-8A3391?style=for-the-badge&logo=pulumi&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform_(Learning)-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![IIS](https://img.shields.io/badge/IIS-5C2D91?style=for-the-badge&logo=microsoft&logoColor=white)
 
-### Monitoring & Observability
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Kibana](https://img.shields.io/badge/Kibana-005571?style=for-the-badge&logo=kibana&logoColor=white)
-![PagerDuty](https://img.shields.io/badge/PagerDuty-06AC38?style=for-the-badge&logo=pagerduty&logoColor=white)
-
-### Testing & Tools
-![MSTest](https://img.shields.io/badge/MSTest-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+### Support & Incident Management
+![ITIL](https://img.shields.io/badge/ITIL-Incident_%7C_Change_%7C_Problem-005571?style=for-the-badge)
+![RCA](https://img.shields.io/badge/RCA_%26_Postmortems-E6522C?style=for-the-badge)
+![Runbooks](https://img.shields.io/badge/SOPs_%26_Runbooks-326CE5?style=for-the-badge)
 ![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
-![1Password](https://img.shields.io/badge/1Password-0094F5?style=for-the-badge&logo=1password&logoColor=white)
+
+### Application Stack (.NET)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_6+-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Web API](https://img.shields.io/badge/Web_API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+### Databases & Security
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![OAuth2](https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
-## 📌 Featured Projects
+## 📌 Professional Experience Highlights
 
-### 🔹 Compass & EDS — Enterprise Data & Workflow Platform
+### 🔹 PFMS Portal: Application Support & Monitoring
+**Client:** Punjab National Bank | **Duration:** Jan 2026 – May 2026
+
+L2 production support for a business-critical banking portal.
+
+- Monitored production .NET applications handling critical banking transaction flows and escalated issues quickly under ITIL incident management
+- Escalated 15+ critical incidents found through IIS and application log monitoring
+- Performed troubleshooting, SQL query troubleshooting and RCA, and kept structured incident logs for recurring issues
+- Validated 100+ application flows against SOPs to catch issues before they reached users
+- Managed SSL certificate renewals and privileged access through ARCON (PAM)
+
+**Tools:** IIS, SQL Server, Windows Server, Postman, JIRA, ARCON
+
+---
+
+### 🔹 Compass & EDS: Enterprise Data & Workflow Platform
 **Client:** Takeda Pharmaceutical | **Duration:** Apr 2022 – Mar 2025
 
-Enterprise data management platform and centralised RESTful API layer serving multiple business units. Achieved 85%+ test coverage and zero critical incidents over 12 months.
+Backend services and centralised API layer used across multiple business units.
 
-**Technologies:** C#, ASP.NET Core, EF Core, SQL Server, PostgreSQL, Docker, Kubernetes, Prometheus, Grafana, Clean Architecture, Agile/Scrum
+- Deployed .NET services to AWS (EKS, EC2, VPC) as Docker containers through GitHub Actions CI/CD
+- Used Prometheus, Grafana and Kibana to monitor services and troubleshoot production issues
+- Supported fortnightly releases, deployments and post-release fixes
+- Optimised and troubleshot SQL queries and indexes
+
+**Tools:** C#, ASP.NET Core, Docker, Kubernetes, AWS, Prometheus, Grafana, Kibana, Kafka
 
 ---
 
 ### 🔹 User Authentication & Login Management System
 **Client:** Maruti Suzuki India Limited | **Duration:** Apr 2025 – Oct 2025
 
-Secure authentication system for 3 automotive applications (Pick and Drop, Nexa Libraries, Arena) serving 10,000+ users with JWT and MFA security.
-
-**Technologies:** ASP.NET MVC, Web API, C#, SQL Server, JWT, MFA, OAuth 2.0, HTML5, CSS3, JavaScript
+Authentication for 3 applications (Pick and Drop, Nexa Libraries, Arena) serving 10,000+ users, using JWT, MFA and OAuth 2.0. Debugged and resolved recurring login failures.
 
 ---
 
-### 🔹 PFMS Portal — Application Support & Monitoring
-**Client:** Punjab National Bank | **Duration:** Jan 2026 – Jun 2026
+## 🧪 SRE Projects (In Progress)
 
-Real-time monitoring and support for a critical government banking portal. Maintained 99.9% uptime and reduced incident resolution time by 20%.
+| Project | What it shows | Status |
+|---|---|---|
+| **Observability for a .NET API on Kubernetes** | Docker, Kubernetes, Prometheus, Grafana, golden-signal dashboards, SLI/SLO, Alertmanager alerts, runbooks | 🔨 Building |
+| **CI/CD + Terraform on AWS** | GitHub Actions pipeline, Terraform for VPC and compute, rollback steps | 🔨 Building |
+| **Incident Simulation & Post-mortems** | Fault injection, alert response, blameless post-mortem write-ups | 📝 Planned |
+| **ELK Logging + Bash Toolkit** | Log pipeline, Kibana dashboards, log parser and health-check scripts | 📝 Planned |
 
-**Technologies:** ASP.NET, IIS, SQL Server, Postman, SSL Management, ARCON, Windows Server
-
----
-
-### 🔹 [CRN Technosoft Product Management API](https://github.com/nikitapandey03/CRN-Technosoft-Product-Management-API)
-A product management REST API built using Clean Architecture.
-
-**Technologies:** C#, ASP.NET Core Web API, EF Core, SQL Server, JWT, Swagger
+> Links will be added here as each project is published.
 
 ---
 
-### 🔹 [Daily .NET Practice](https://github.com/nikitapandey03/Daily-DotNet-Practice)
-C# programming exercises, logic-building problems, and practical .NET examples.
+## 📂 Other Repositories
 
-### 🔹 [Daily .NET Theory](https://github.com/nikitapandey03/Daily-DotNet-Theory)
-.NET concepts, technical notes, and interview preparation material.
+- 🔹 [90 Days of DevOps](https://github.com/nikitapandey03/90DaysOfDevOps): my cloud and DevOps learning journey
+- 🔹 [CRN Technosoft Product Management API](https://github.com/nikitapandey03/CRN-Technosoft-Product-Management-API): REST API using Clean Architecture (C#, ASP.NET Core, EF Core, JWT, Swagger)
+- 🔹 [Daily .NET Practice](https://github.com/nikitapandey03/Daily-DotNet-Practice): C# exercises and logic building
+- 🔹 [Daily .NET Theory](https://github.com/nikitapandey03/Daily-DotNet-Theory): .NET concepts and interview notes
 
-### 🔹 [90 Days of DevOps](https://github.com/nikitapandey03/90DaysOfDevOps)
-My learning journey exploring cloud and DevOps concepts.
+---
+
+## 🎯 Current Focus
+
+- SLI/SLO, error budgets and golden signals
+- Terraform (Infrastructure as Code) and Datadog (APM, dashboards, monitors)
+- Prometheus alerting, on-call practices and incident response
+- Linux troubleshooting and Bash automation
+- Advanced AWS: IAM, EKS autoscaling, CloudWatch
 
 ---
 
@@ -166,17 +153,6 @@ My learning journey exploring cloud and DevOps concepts.
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nikitapandey03&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nikitapandey03&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 🎯 Current Focus
-
-- Deepening AWS cloud expertise (EKS, Lambda, CloudWatch)
-- Exploring Infrastructure as Code with Pulumi
-- Practising Clean Architecture and Microservices patterns
-- Preparing for senior .NET Developer interviews
-- Exploring Kafka and event-driven architecture
-- Contributing to open source .NET projects
 
 ---
 
