@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Nikita Pandey!
 
-🛠️ **Junior SRE | .NET Application Support (L1/L2) | Cloud & DevOps | 4+ Years**
+🛠️ **Site Reliability Engineer (SRE) | .NET Application Support (L1/L2) | Cloud & DevOps | 4+ Years**
 
 Keeping business-critical applications reliable through monitoring, incident management and root-cause analysis, across banking, pharmaceutical and automotive domains.
 
